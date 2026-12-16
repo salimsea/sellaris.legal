@@ -1,0 +1,40 @@
+# Sellaris Legal Center
+
+Static Privacy Policy & Account Deletion pages for the 4 official Sellaris applications (ready for Google Play Console, App Store Connect, GitHub Pages, Cloudflare Pages, or Vercel).
+
+## Folder Structure
+
+```text
+sellaris.legal/
+├── index.html                  # Portal pusat dokumen legal 4 aplikasi
+├── assets/                     # Shared CSS, JS (ID/EN switcher + TOC scrollspy + form), logos & icons
+├── pos/
+│   ├── privacy/index.html      # Sellaris POS (com.sellaris.app)
+│   └── delete-account/index.html
+├── lodging/
+│   ├── privacy/index.html      # Sellaris Stay (com.sellaris.lodging)
+│   └── delete-account/index.html
+├── rental/
+│   ├── privacy/index.html      # Sellaris Play (com.sellaris.rental)
+│   └── delete-account/index.html
+└── laundry/
+    ├── privacy/index.html      # Sellaris Wash (com.sellaris.laundry)
+    └── delete-account/index.html
+```
+
+## URL Reference for Google Play Console
+
+| App | Package ID | Privacy Policy Path | Delete Account Path |
+|---|---|---|---|
+| **Sellaris POS** | `com.sellaris.app` | `/pos/privacy/` | `/pos/delete-account/` |
+| **Sellaris Stay** | `com.sellaris.lodging` | `/lodging/privacy/` | `/lodging/delete-account/` |
+| **Sellaris Play** | `com.sellaris.rental` | `/rental/privacy/` | `/rental/delete-account/` |
+| **Sellaris Wash** | `com.sellaris.laundry` | `/laundry/privacy/` | `/laundry/delete-account/` |
+
+> Append `?lang=en` to any URL to open directly in English (e.g., `/pos/privacy/?lang=en`).
+
+## Local Preview
+
+```bash
+python3 -m http.server 8080
+```
