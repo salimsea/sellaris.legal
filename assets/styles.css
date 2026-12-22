@@ -86,6 +86,22 @@ body.theme-laundry {
   --primary-rgb: 14, 165, 233;
 }
 
+body.theme-hpp {
+  --primary: #6c5ce7;
+  --primary-hover: #5647c9;
+  --primary-light: #ede9fe;
+  --primary-surface: #f5f3ff;
+  --primary-rgb: 108, 92, 231;
+}
+
+body.theme-ceksaldo {
+  --primary: #4370de;
+  --primary-hover: #355dc0;
+  --primary-light: #e0e7ff;
+  --primary-surface: #eef2ff;
+  --primary-rgb: 67, 112, 222;
+}
+
 body.theme-portal {
   --primary: #10b981;
   --primary-hover: #059669;
