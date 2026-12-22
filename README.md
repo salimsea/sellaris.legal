@@ -1,6 +1,6 @@
 # Sellaris Legal Center
 
-Static Privacy Policy & Account Deletion pages for the 4 official Sellaris applications plus HPP Calculator and Cek Saldo (ready for Google Play Console, App Store Connect, GitHub Pages, Cloudflare Pages, or Vercel).
+Static Privacy Policy & Account Deletion pages for Sellaris applications, HPP Calculator, Cek Saldo, and Buat Invoice (ready for Google Play Console, App Store Connect, GitHub Pages, Cloudflare Pages, or Vercel).
 
 ## Folder Structure
 
@@ -22,8 +22,10 @@ sellaris.legal/
 │   └── delete-account/index.html
 ├── hpp-calculator/
 │   └── privacy/index.html      # HPP Calculator (com.seal.hppcalculator, offline)
-└── ceksaldo/
+├── ceksaldo/
     └── privacy/index.html      # Cek Saldo (com.sellaris.ceksaldo, offline NFC)
+└── invoice-maker/
+    └── privacy/index.html      # Buat Invoice (com.sellaris.invoicemaker, offline)
 ```
 
 ## URL Reference for Google Play Console
@@ -36,6 +38,7 @@ sellaris.legal/
 | **Sellaris Wash** | `com.sellaris.laundry` | `/laundry/privacy/` | `/laundry/delete-account/` |
 | **HPP Calculator** | `com.seal.hppcalculator` | `/hpp-calculator/privacy/` | — *(Offline, no account)* |
 | **Cek Saldo** | `com.sellaris.ceksaldo` | `/ceksaldo/privacy/` | — *(Offline, no account)* |
+| **Buat Invoice** | `com.sellaris.invoicemaker` | `/invoice-maker/privacy/` | — *(Offline, no account)* |
 
 > Append `?lang=en` to any URL to open directly in English (e.g., `/pos/privacy/?lang=en`).
 

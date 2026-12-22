@@ -94,6 +94,14 @@ body.theme-hpp {
   --primary-rgb: 108, 92, 231;
 }
 
+body.theme-invoice {
+  --primary: #202124;
+  --primary-hover: #000000;
+  --primary-light: #dadce0;
+  --primary-surface: #f1f3f4;
+  --primary-rgb: 32, 33, 36;
+}
+
 body.theme-ceksaldo {
   --primary: #4370de;
   --primary-hover: #355dc0;
